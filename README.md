@@ -1,15 +1,19 @@
 # Portfólio de Victor Martins Reis
 
-Site pessoal estático, em português, publicado via GitHub Pages. O portfólio apresenta a experiência administrativa e operacional em ambiente industrial, a formação em Engenharia da Computação na UVA e projetos pessoais de tecnologia.
+[Ver o portfólio](https://victormrreis.github.io/) · [Explorar projetos](https://victormrreis.github.io/#projetos) · [Abrir o currículo em PDF](Curriculo_Victor_Martins_Reis_Principal.pdf)
 
-## Conteúdo
+Neste site, apresento minha experiência no apoio às equipes de uma usina termelétrica, minha formação em Engenharia da Computação e os projetos que desenvolvo por conta própria. Na seção de projetos, você pode filtrar os trabalhos por área e abrir o código de cada repositório público.
 
-- `index.html`: página responsiva, estilos e interações em um único arquivo.
-- `og-cover.svg`: imagem de compartilhamento Open Graph.
-- `Curriculo_Victor_Martins_Reis_Principal.pdf`: currículo principal em PDF pesquisável.
+## Como o site funciona
+
+O navegador carrega o HTML, o CSS e o JavaScript de [`index.html`](index.html). Para conferir a página localmente, baixe o repositório e abra esse arquivo no navegador. Não é preciso instalar dependências.
+
+| Arquivo | Onde aparece |
+| --- | --- |
+| [`index.html`](index.html) | Conteúdo, layout responsivo, navegação e filtros de projetos |
+| [`og-cover.svg`](og-cover.svg) | Imagem indicada para a prévia do link nas redes sociais |
+| [`Curriculo_Victor_Martins_Reis_Principal.pdf`](Curriculo_Victor_Martins_Reis_Principal.pdf) | Currículo acessível pelos botões **CV PDF** |
 
 ## Publicação
 
-O site não exige processo de build. Para atualizar o GitHub Pages, publique esses arquivos na raiz do repositório `victormrreis/victormrreis.github.io`.
-
-As descrições de projeto qualificam o que é estudo, experimento ou iniciativa em desenvolvimento. Repositórios privados não são expostos na página pública.
+O GitHub Pages publica o site a partir dos arquivos na raiz deste repositório. Ao substituir o currículo ou a capa, mantenha os nomes acima ou atualize as referências em `index.html`. Antes de publicar, confira os filtros, os links dos projetos e a abertura do PDF no celular e no computador.
